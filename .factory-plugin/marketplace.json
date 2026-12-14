@@ -1,0 +1,14 @@
+{
+  "name": "drex-droid",
+  "description": "Drex plugins for Factory Droid.",
+  "owner": { "name": "Nace.AI", "url": "https://nace.ai" },
+  "plugins": [
+    {
+      "name": "drex",
+      "description": "drex_decide: calibrated yes/no, choice and score decisions from Drex, Nace's decision model.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/nace-ai/drex-droid"
+    }
+  ]
+}

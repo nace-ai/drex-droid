@@ -1,0 +1,8 @@
+{
+  "name": "drex",
+  "version": "0.1.0",
+  "description": "drex_decide: calibrated yes/no, choice and score decisions from Drex, Nace's decision model.",
+  "author": { "name": "Nace.AI", "url": "https://nace.ai" },
+  "homepage": "https://github.com/nace-ai/drex-droid",
+  "license": "Apache-2.0"
+}
