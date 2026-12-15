@@ -66,7 +66,8 @@ in `nace-ai/drex-agent-tools`; `test/` replays its fixtures.
 
 Each call is one `POST https://console.nace.ai/v1/systemone` with your key, the `state` and the `questions`, and
 nothing else from your session. It names itself with `X-Nace-Client: drex-droid/<version>`, so its usage shows up as
-its own channel.
+its own channel, and passes on the name your MCP host gives itself as `X-Nace-Agent` (Droid sends `factory-cli`), so
+Drex can tell which agent made the call.
 
 ## Limits
 
